@@ -1,0 +1,28 @@
+{
+  "bundles": [
+    {
+      "id": "69e313b654548dbd",
+      "name": "welcome_letspractice_mylanguage_0",
+      "category": "My Language",
+      "platform": "Windows/Default",
+      "sizeBytes": 13741340,
+      "source": "local"
+    },
+    {
+      "id": "e1e263654e49ee91",
+      "name": "welcome_letspractice_myskills_0",
+      "category": "My Skills",
+      "platform": "Windows/Default",
+      "sizeBytes": 9825616,
+      "source": "local"
+    },
+    {
+      "id": "9440168de18f328d",
+      "name": "welcome_letspractice_mywords_0",
+      "category": "My Words",
+      "platform": "Windows/Default",
+      "sizeBytes": 10676411,
+      "source": "local"
+    }
+  ]
+}

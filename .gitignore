@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local backend caches and uploads (contain extracted Unity content)
+.cache/
+.uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Do NOT ignore frontend/public/demo: the GitHub Pages build needs it.
